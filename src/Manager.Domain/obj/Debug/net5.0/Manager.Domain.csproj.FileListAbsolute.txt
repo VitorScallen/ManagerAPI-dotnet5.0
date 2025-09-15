@@ -1,0 +1,12 @@
+C:\Estudos\.NET\Udemy\Criando uma API Robusta em .NET + Azure\src\Manager.Domain\bin\Debug\net5.0\Manager.Domain.deps.json
+C:\Estudos\.NET\Udemy\Criando uma API Robusta em .NET + Azure\src\Manager.Domain\bin\Debug\net5.0\Manager.Domain.dll
+C:\Estudos\.NET\Udemy\Criando uma API Robusta em .NET + Azure\src\Manager.Domain\bin\Debug\net5.0\Manager.Domain.pdb
+C:\Estudos\.NET\Udemy\Criando uma API Robusta em .NET + Azure\src\Manager.Domain\obj\Debug\net5.0\Manager.Domain.csproj.AssemblyReference.cache
+C:\Estudos\.NET\Udemy\Criando uma API Robusta em .NET + Azure\src\Manager.Domain\obj\Debug\net5.0\Manager.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Estudos\.NET\Udemy\Criando uma API Robusta em .NET + Azure\src\Manager.Domain\obj\Debug\net5.0\Manager.Domain.AssemblyInfoInputs.cache
+C:\Estudos\.NET\Udemy\Criando uma API Robusta em .NET + Azure\src\Manager.Domain\obj\Debug\net5.0\Manager.Domain.AssemblyInfo.cs
+C:\Estudos\.NET\Udemy\Criando uma API Robusta em .NET + Azure\src\Manager.Domain\obj\Debug\net5.0\Manager.Domain.csproj.CoreCompileInputs.cache
+C:\Estudos\.NET\Udemy\Criando uma API Robusta em .NET + Azure\src\Manager.Domain\obj\Debug\net5.0\Manager.Domain.dll
+C:\Estudos\.NET\Udemy\Criando uma API Robusta em .NET + Azure\src\Manager.Domain\obj\Debug\net5.0\refint\Manager.Domain.dll
+C:\Estudos\.NET\Udemy\Criando uma API Robusta em .NET + Azure\src\Manager.Domain\obj\Debug\net5.0\Manager.Domain.pdb
+C:\Estudos\.NET\Udemy\Criando uma API Robusta em .NET + Azure\src\Manager.Domain\obj\Debug\net5.0\ref\Manager.Domain.dll

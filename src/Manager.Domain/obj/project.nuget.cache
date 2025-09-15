@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "RKQS+r4xOCQ=",
+  "success": true,
+  "projectFilePath": "C:\\Estudos\\.NET\\Udemy\\Criando uma API Robusta em .NET + Azure\\src\\Manager.Domain\\Manager.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\scall\\.nuget\\packages\\fluentvalidation\\10.3.6\\fluentvalidation.10.3.6.nupkg.sha512"
+  ],
+  "logs": []
+}
